@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iCodeWin - Documentation</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/icon.jpg" type="image/x-icon">
+    <style>
+        .docs-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .docs-grid {
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .doc-item {
+            margin-top: 5vh;
+            background-color: var(--bg-dark);
+            border: 1px solid var(--border-dark);
+            border-radius: 8px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .doc-item:hover {
+            border-color: var(--accent-blue);
+            transform: translateY(-5px);
+            background-color: rgba(30, 144, 255, 0.05);
+        }
+
+        .doc-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: var(--accent-blue);
+        }
+
+        .doc-item p {
+            color: var(--text-gray);
+            line-height: 1.8;
+        }
+
+        .docs-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .docs-section {
+            min-height: 100vh;
+            padding: 10vh 40px;
+            background-color: var(--bg-black);
+            border-top: 1px solid var(--border-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        li {
+            color: #a0a0a0;
+        }
+
+        a {
+            color: dodgerblue;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/img/icon.jpg" alt="iCodeWin Logo" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#features">Features</a></li>
+                <li><a href="index.html#why-icodwin">Why iCodeWin?</a></li>
+                <li><a href="index.html#code-examples">About</a></li>
+                <li><a href="docs.html">Docs</a></li>
+                <li><a href="https://icodewin.vercel.app/" class="nav-cta">Start Building</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Documentation Section -->
+    <section class="docs-section" id="documentation">
+        <div class="docs-container">
+            <h2>Documentation</h2>
+            <div class="docs-grid" id="docsGrid">
+                <div class="doc-item">
+                    <h3 class="doc-title">Getting Started</h3>
+                    <p class="content"></p>
+                    <ol>
+                        <li>Open iCodeWin editor by clicking "Start Building"</li>
+                        <li>Create a new project and name it in the prompt</li>
+                        <li>Code your Application in HTML, CSS and Javascript X Swift while enjoying our live preview
+                        </li>
+                        <li>Once you are done, click "Download .ipa" to get your unsigned .ipa file</li>
+                        <li>Sideload your .ipa file using the tools listed in sideload section of Docs</li>
+                    </ol>
+                    <p></p>
+                </div>
+
+                <div class="doc-item">
+                    <h3 class="doc-title">Link notification API to project</h3>
+                    <p class="content">Link notification API as first link in body for it to work. It is pre-linked by
+                        default. <br>Code snippet: <br> &lt;script src="../js/notification.js"&gt;&lt;/script&gt;</p>
+                </div>
+                <div class="doc-item">
+                    <h3 class="doc-title">Common errors:</h3>
+                    <p class="content">Common errors are: <br> Unstable Internet: Fixed by connecting to a stable Wi-Fi.
+                        <br>Failed to fetch: Fixed by waiting for us to get our servers back online (usually done within
+                        48h)
+                    </p>
+                </div>
+                <div class="doc-item">
+                    <h3 class="doc-title">Sideloading tools</h3>
+                    <p class="content"></p>
+                    <ol>
+                        <li>Our partner, <a href="https://sideload.pages.dev/"> Scarlet</a></li>
+                        <li>Tool to sideload from PC, <a href="https://github.com/nab138/iloader">iLoader</a></li>
+                        <li>Use PC once, refresh with VPN: <a href="https://sidestore.io/">SideStore</a></li>
+                        <li>Use PC once, refresh over home Wi-Fi: <a href="https://sideloadly.io/">Sideloadly</a></li>
+                        <li>Refresh by connecting PC and Phone with a cable every 7 days: <a
+                                href="https://altstore.io/">AltStore</a></li>
+                    </ol>
+                    <p></p>
+                </div>
+                <div class="doc-item">
+                    <h3 class="doc-title">Icon conflicts</h3>
+                    <p class="content">We noticed there are icon conflicts when repeatedly sideloading different apps
+                        from our IDE. This is due to your local iPhone cache saving icons of previous versions of the
+                        app with the same bundle ID. To fix this issue simply initiate a full reboot of your iPhone</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Integrated into Docs Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="docs.html">Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html#code-examples">About</a></li>
+                        <li><a href="index.html#blog">Blog</a></li>
+                        <li><a href="index.html#cta">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy</a></li>
+                        <li><a href="#terms">Terms</a></li>
+                        <li><a href="#security">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 iCodeWin by ShadowHex. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Auto-sort documentation items alphabetically by title
+        document.addEventListener('DOMContentLoaded', function () {
+            const docsGrid = document.getElementById('docsGrid');
+            const docItems = Array.from(docsGrid.querySelectorAll('.doc-item'));
+
+            // Sort items alphabetically by title
+            docItems.sort((a, b) => {
+                const titleA = a.querySelector('.doc-title').textContent.trim().toLowerCase();
+                const titleB = b.querySelector('.doc-title').textContent.trim().toLowerCase();
+                return titleA.localeCompare(titleB);
+            });
+
+            // Clear the grid and re-insert sorted items
+            docsGrid.innerHTML = '';
+            docItems.forEach(item => {
+                docsGrid.appendChild(item);
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
